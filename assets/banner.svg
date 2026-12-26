@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Priyankar Chandra, student and musician">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182e"/><stop offset="1" stop-color="#124b53"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#55d6c2"/><stop offset="1" stop-color="#90a5ff"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b7e5ec" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1000" height="300" rx="18" fill="url(#bg)"/><rect width="1000" height="300" rx="18" fill="url(#grid)"/>
+<g font-family="monospace" fill="#77dfcd" font-size="15" letter-spacing="3"><text x="52" y="63">STUDENT / MUSICIAN</text></g>
+<text x="50" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#f4f8ff">Priyankar Chandra</text>
+<text x="53" y="171" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#b7cce0">Exploring full-stack development &amp; music</text>
+<path d="M36 205H590" stroke="#8edbd6" stroke-opacity=".3"/>
+<text x="53" y="241" font-family="monospace" font-size="16" fill="#83e0cf">BTech · Year 2</text>
+<g transform="translate(670 36)"><circle cx="136" cy="112" r="98" fill="#112b3b" stroke="#69d5c4" stroke-opacity=".6"/><circle cx="136" cy="112" r="85" fill="none" stroke="#a7b8ff" stroke-opacity=".4" stroke-dasharray="3 6"/>
+<path d="M27 113H59l9-18 10 41 13-70 13 91 12-62 10 33 11-57 12 77 12-48 11 24 10-40 10 31h40" fill="none" stroke="url(#wave)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="61" font-family="monospace" font-size="19" fill="#93dccc">&lt;/&gt;</text><path d="M101 180h70m-70 5h70m-70 5h70" stroke="#aabaff" stroke-width="2" opacity=".65"/></g>
+</svg>
